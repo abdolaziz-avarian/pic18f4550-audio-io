@@ -1,0 +1,8 @@
+# MPLAB X project files and build outputs
+*.X
+nbproject/
+build/
+dist/
+*.o
+*.hex
+*.elf
